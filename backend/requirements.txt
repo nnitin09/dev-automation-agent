@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+playwright
+google-genai
+httpx
+apscheduler
+python-dotenv
